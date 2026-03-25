@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Student Utility Web App</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Smart Student Utility Web App</h1>
+      <p>A multi-feature web application</p>
+    </header>
+
+    <div class="container">
+      <div class="toggle-container">
+        <button class="toggle-btn" onclick="toggleDarkMode()">
+          Dark / Light Mode
+        </button>
+      </div>
+
+      <!-- Section 1: Simple Login Validation -->
+      <section class="card">
+        <h2>Login Validation</h2>
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter username" />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password" />
+
+        <button class="btn btn-primary" onclick="validateLogin()">Login</button>
+        <button class="btn btn-reset" onclick="resetLogin()">Reset</button>
+
+        <div class="result" id="loginResult"></div>
+      </section>
+
+      <!-- Section 2: Student Grade Calculator -->
+      <section class="card">
+        <h2>Student Grade Calculator</h2>
+        <label for="studentName">Student Name</label>
+        <input type="text" id="studentName" placeholder="Enter student name" />
+
+        <div class="marks-grid">
+          <div>
+            <label for="sub1">Subject 1 (out of 100)</label>
+            <input
+              type="number"
+              id="sub1"
+              min="0"
+              max="100"
+              placeholder="Marks"
+            />
+          </div>
+          <div>
+            <label for="sub2">Subject 2 (out of 100)</label>
+            <input
+              type="number"
+              id="sub2"
+              min="0"
+              max="100"
+              placeholder="Marks"
+            />
+          </div>
+          <div>
+            <label for="sub3">Subject 3 (out of 100)</label>
+            <input
+              type="number"
+              id="sub3"
+              min="0"
+              max="100"
+              placeholder="Marks"
+            />
+          </div>
+          <div>
+            <label for="sub4">Subject 4 (out of 100)</label>
+            <input
+              type="number"
+              id="sub4"
+              min="0"
+              max="100"
+              placeholder="Marks"
+            />
+          </div>
+          <div>
+            <label for="sub5">Subject 5 (out of 100)</label>
+            <input
+              type="number"
+              id="sub5"
+              min="0"
+              max="100"
+              placeholder="Marks"
+            />
+          </div>
+        </div>
+
+        <button class="btn btn-primary" onclick="calculateGrade()">
+          Calculate Grade
+        </button>
+        <button class="btn btn-reset" onclick="resetGrade()">Reset</button>
+
+        <div class="result" id="gradeResult"></div>
+      </section>
+
+      <!-- Section 3: Palindrome Checker -->
+      <section class="card">
+        <h2>Palindrome Checker</h2>
+        <label for="palindromeInput">Enter a word</label>
+        <input
+          type="text"
+          id="palindromeInput"
+          placeholder="Enter a word"
+          oninput="updateCharCount()"
+        />
+        <div class="char-counter" id="charCounter">Character count: 0</div>
+
+        <button class="btn btn-primary" onclick="checkPalindrome()">
+          Check
+        </button>
+        <button class="btn btn-reset" onclick="resetPalindrome()">Reset</button>
+
+        <div class="result" id="palindromeResult"></div>
+      </section>
+
+      <!-- Section 4: Number Analyzer -->
+      <section class="card">
+        <h2>Number Analyzer</h2>
+        <label for="numberInput">Enter a number</label>
+        <input type="number" id="numberInput" placeholder="Enter a number" />
+
+        <button class="btn btn-primary" onclick="analyzeNumber()">
+          Analyze
+        </button>
+        <button class="btn btn-reset" onclick="resetNumber()">Reset</button>
+
+        <div class="result" id="numberResult"></div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
